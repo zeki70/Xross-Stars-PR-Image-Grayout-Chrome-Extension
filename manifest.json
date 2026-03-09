@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Xross Stars PR Image Grayout",
+  "version": "1.0.0",
+  "description": "Gray out Xross Stars card images when the parsed source URL contains 'pr'.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://xross-stars.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
