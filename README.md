@@ -18,6 +18,10 @@
 4. このフォルダ（`manifest.json` があるフォルダ）を選択
 5. `https://xross-stars.com/` を開いて動作確認
 
+## イメージ画像
+<img width="1264" height="968" alt="image" src="https://github.com/user-attachments/assets/3a7455a6-a8da-4d41-812f-0efbdfbc2d34" />
+
+
 ## カスタマイズ
 
 - グレーの強さは `content.js` の `filter: grayscale(100%)` を調整
